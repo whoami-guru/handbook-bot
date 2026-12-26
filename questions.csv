@@ -1,3 +1,11 @@
-id,question,covered,expected_answer,expected_section
-Q1,When does the library close on Saturdays?,yes,"6:00 pm. On weekends it is open 9:00 am to 6:00 pm (the reading hall stays open until midnight during the two weeks of end-semester exams).",6
-Q2,What are the bus routes?,no,"It should say it does not know: section 14 lists transport bus routes as not covered. It should suggest the Help Desk, extension 2101.",
+﻿id,question,covered,expected_answer,expected_section
+Q1,When does the library close on Saturdays?,yes,6:00 pm on weekends; open 9:00 am to 6:00 pm. Reading hall until midnight during the two weeks of end-semester exams.,6
+Q2,What are the bus routes?,no,I do not know; bus routes are not covered. Ask the Student Help Desk (extension 2101).,
+Q3,Where is the Student Help Desk?,yes,"Block A, ground floor, room A-012.",1
+Q4,How much does a replacement ID cost?,yes,₹250; ready in 3 working days.,2
+Q5,What attendance is required for the exam?,yes,"At least 75% in each subject; 65–74% may apply for condonation, not automatic.",3
+Q6,How many books can an undergraduate borrow?,yes,Up to 4 books for 14 days.,6
+Q7,What is the daily Wi-Fi data limit?,yes,10 GB per day; speed reduced until midnight after that.,10
+Q8,What is the campus bus ticket price?,no,Not covered; ask the Student Help Desk (extension 2101).,
+Q9,What is the campus placement salary?,no,Not covered; ask the Student Help Desk (extension 2101).,
+Q10,When is the hostel gate closed?,yes,10:00 pm; inform the warden in advance via the portal if returning later.,7
